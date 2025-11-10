@@ -1,0 +1,13 @@
+{
+  "name": "umbranet-backend",
+  "version": "0.0.1",
+  "description": "Backend API for UmbraNET",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["umbranet", "backend", "api"],
+  "author": "",
+  "license": "ISC"
+}
