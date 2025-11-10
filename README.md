@@ -2,18 +2,39 @@
 
 Backend API for the UmbraNET project.
 
-## Deployment
-
-This backend is configured for deployment on [Railway](https://railway.app/).
-
-## Getting Started
-
-Coming soon...
+**Live URL:** https://umbranet-backend-production.up.railway.app
 
 ## Tech Stack
 
-To be determined based on project requirements.
+- Node.js
+- Express
+- CORS enabled for frontend communication
 
-## Environment Variables
+## Getting Started
 
-Configuration will be added as the project develops.
+```bash
+# Install dependencies
+npm install
+
+# Run locally
+npm start
+```
+
+## Deployment on Railway
+
+This backend is deployed on [Railway](https://railway.app/).
+
+### Required Environment Variables
+
+Set these in your Railway project settings:
+
+```
+FRONTEND_URL=https://your-vercel-app.vercel.app
+```
+
+- `PORT` is automatically provided by Railway
+- `FRONTEND_URL` should be set to your Vercel deployment URL for CORS
+
+## API Endpoints
+
+- `GET /` - Health check endpoint
